@@ -3,7 +3,7 @@ ModRes (Modified Resplan) is a cleaned and enhanced version of the ResPlan datas
 remove any invalid floor plans, geometry errors, and duplicates. As well as the geometry, each floor plan is accompanied by three dual graphs, making it ready for 
 use for spatial analysis, Graph Machine Learning (GML) and other applications.
 
-![Floor plan](images/graph-examples.png)
+![Floor plan](images/graph-examples-2.png)
 
 ## Dual Graphs
 Each floor plan in the ModRes dataset is provided with three dual graphs:
