@@ -1,0 +1,320 @@
+{
+    "properties": {
+        "bedrooms": 1,
+        "perimeter": 1,
+        "size": 0,
+        "unit_type_0": 1,
+        "unit_type_1": 0,
+        "unit_type_2": 0,
+        "unit_type_3": 0
+    },
+    "vertices": {
+        "Vertex_0000": {
+            "geometry": [
+                [
+                    88.937733,
+                    109.958161,
+                    0.0
+                ],
+                [
+                    92.579475,
+                    109.958161,
+                    0.0
+                ],
+                [
+                    92.579475,
+                    105.410514,
+                    0.0
+                ],
+                [
+                    88.937733,
+                    105.410514,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0012",
+            "perimeter": 1,
+            "size": 1,
+            "type": 1,
+            "vertex_color": "#20b2aa",
+            "vertex_size": 7,
+            "x": 90.758604,
+            "y": 107.684337,
+            "z": 0.0
+        },
+        "Vertex_0001": {
+            "geometry": [
+                [
+                    95.677673,
+                    110.103106,
+                    0.0
+                ],
+                [
+                    94.047042,
+                    110.103106,
+                    0.0
+                ],
+                [
+                    94.047042,
+                    112.784588,
+                    0.0
+                ],
+                [
+                    95.677673,
+                    112.784588,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0003",
+            "perimeter": 1,
+            "size": 1,
+            "type": 2,
+            "vertex_color": "#ff8c00",
+            "vertex_size": 7,
+            "x": 94.862358,
+            "y": 111.443847,
+            "z": 0.0
+        },
+        "Vertex_0002": {
+            "geometry": [
+                [
+                    92.72442,
+                    107.421615,
+                    0.0
+                ],
+                [
+                    92.72442,
+                    111.933036,
+                    0.0
+                ],
+                [
+                    93.902097,
+                    111.933036,
+                    0.0
+                ],
+                [
+                    93.902097,
+                    109.958161,
+                    0.0
+                ],
+                [
+                    101.547943,
+                    109.958161,
+                    0.0
+                ],
+                [
+                    101.547943,
+                    106.099002,
+                    0.0
+                ],
+                [
+                    95.967568,
+                    106.099002,
+                    0.0
+                ],
+                [
+                    95.967568,
+                    107.421615,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0015",
+            "perimeter": 1,
+            "size": 1,
+            "type": 0,
+            "vertex_color": "#8b8b83",
+            "vertex_size": 7,
+            "x": 96.035507,
+            "y": 108.852954,
+            "z": 0.0
+        },
+        "Vertex_0003": {
+            "geometry": [
+                [
+                    90.006702,
+                    115.701605,
+                    0.0
+                ],
+                [
+                    93.902097,
+                    115.701605,
+                    0.0
+                ],
+                [
+                    93.902097,
+                    112.077981,
+                    0.0
+                ],
+                [
+                    90.006702,
+                    112.077981,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0002",
+            "perimeter": 1,
+            "size": 0,
+            "type": 1,
+            "vertex_color": "#20b2aa",
+            "vertex_size": 7,
+            "x": 91.9544,
+            "y": 113.889793,
+            "z": 0.0
+        },
+        "Vertex_0004": {
+            "geometry": [
+                [
+                    92.579475,
+                    111.933036,
+                    0.0
+                ],
+                [
+                    92.579475,
+                    110.103106,
+                    0.0
+                ],
+                [
+                    90.006702,
+                    110.103106,
+                    0.0
+                ],
+                [
+                    90.006702,
+                    111.933036,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0006",
+            "perimeter": 1,
+            "size": 1,
+            "type": 2,
+            "vertex_color": "#ff8c00",
+            "vertex_size": 7,
+            "x": 91.293088,
+            "y": 111.018071,
+            "z": 0.0
+        },
+        "Vertex_0005": {
+            "geometry": [
+                [
+                    93.630331,
+                    104.794493,
+                    0.0
+                ],
+                [
+                    92.760651,
+                    104.794493,
+                    0.0
+                ],
+                [
+                    92.760651,
+                    107.421615,
+                    0.0
+                ],
+                [
+                    95.967568,
+                    107.421615,
+                    0.0
+                ],
+                [
+                    95.967568,
+                    104.794493,
+                    0.0
+                ],
+                [
+                    94.300691,
+                    104.794493,
+                    0.0
+                ],
+                [
+                    94.300691,
+                    104.830729,
+                    0.0
+                ],
+                [
+                    93.630331,
+                    104.830729,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0014",
+            "perimeter": 1,
+            "size": 1,
+            "type": 3,
+            "vertex_color": "#4682b4",
+            "vertex_size": 7,
+            "x": 94.16481,
+            "y": 105.460332,
+            "z": 0.0
+        }
+    },
+    "edges": {
+        "Edge_0": {
+            "edge_color": "red",
+            "edge_type": 0,
+            "source": "Vertex_0000",
+            "target": "Vertex_0004",
+            "width": 4
+        },
+        "Edge_1": {
+            "edge_color": "red",
+            "edge_type": 0,
+            "source": "Vertex_0000",
+            "target": "Vertex_0002",
+            "width": 4
+        },
+        "Edge_2": {
+            "edge_color": "black",
+            "edge_type": 2,
+            "source": "Vertex_0005",
+            "target": "Vertex_0000",
+            "width": 4
+        },
+        "Edge_3": {
+            "edge_color": "black",
+            "edge_type": 2,
+            "source": "Vertex_0001",
+            "target": "Vertex_0003",
+            "width": 4
+        },
+        "Edge_4": {
+            "edge_color": "red",
+            "edge_type": 0,
+            "source": "Vertex_0001",
+            "target": "Vertex_0002",
+            "width": 4
+        },
+        "Edge_5": {
+            "edge_color": "black",
+            "edge_type": 2,
+            "source": "Vertex_0002",
+            "target": "Vertex_0004",
+            "width": 4
+        },
+        "Edge_6": {
+            "edge_color": "red",
+            "edge_type": 0,
+            "source": "Vertex_0003",
+            "target": "Vertex_0002",
+            "width": 4
+        },
+        "Edge_7": {
+            "connects": [
+                0,
+                3
+            ],
+            "edge_color": "blue",
+            "edge_type": 1,
+            "source": "Vertex_0002",
+            "target": "Vertex_0005",
+            "width": 4
+        },
+        "Edge_8": {
+            "edge_color": "black",
+            "edge_type": 2,
+            "source": "Vertex_0004",
+            "target": "Vertex_0003",
+            "width": 4
+        }
+    }
+}

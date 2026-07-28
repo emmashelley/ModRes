@@ -1,0 +1,1069 @@
+{
+    "properties": {
+        "area": 2,
+        "bedrooms": 2,
+        "category": "graph",
+        "generated_by": "Graph.ByJSONDictionary",
+        "ontology_class": "top:Graph",
+        "ontology_uri": "http://w3id.org/topologicpy#Graph",
+        "perimeter": 2,
+        "unit_type_0": 1,
+        "unit_type_1": 0,
+        "unit_type_2": 0,
+        "unit_type_3": 0
+    },
+    "vertices": {
+        "Vertex_0000": {
+            "aabb": [
+                125.41351,
+                120.065591,
+                0.0,
+                131.456004,
+                124.493133,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    125.41351,
+                    122.573016,
+                    0.0
+                ],
+                [
+                    125.41351,
+                    124.493133,
+                    0.0
+                ],
+                [
+                    131.456004,
+                    124.493133,
+                    0.0
+                ],
+                [
+                    131.456004,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    126.305983,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    126.305983,
+                    122.573016,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0000",
+            "index": 0,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 1,
+            "vertex_color": "#20b2aa",
+            "vertex_size": 7,
+            "x": 127.725166,
+            "y": 122.377247,
+            "z": 0.0
+        },
+        "Vertex_0001": {
+            "aabb": [
+                134.975726,
+                126.057913,
+                0.0,
+                139.190775,
+                132.121657,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    139.190775,
+                    132.121657,
+                    0.0
+                ],
+                [
+                    139.190775,
+                    128.055354,
+                    0.0
+                ],
+                [
+                    136.810846,
+                    128.055354,
+                    0.0
+                ],
+                [
+                    136.810846,
+                    126.057913,
+                    0.0
+                ],
+                [
+                    134.975726,
+                    126.057913,
+                    0.0
+                ],
+                [
+                    134.975726,
+                    132.121657,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0001",
+            "index": 1,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 1,
+            "vertex_color": "#20b2aa",
+            "vertex_size": 7,
+            "x": 136.992449,
+            "y": 128.744975,
+            "z": 0.0
+        },
+        "Vertex_0002": {
+            "aabb": [
+                139.155064,
+                128.197312,
+                0.0,
+                139.388808,
+                129.004788,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    139.388808,
+                    128.197312,
+                    0.0
+                ],
+                [
+                    139.155064,
+                    128.197312,
+                    0.0
+                ],
+                [
+                    139.155064,
+                    129.004788,
+                    0.0
+                ],
+                [
+                    139.388808,
+                    129.004788,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0002",
+            "index": 2,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 139.271936,
+            "y": 128.60105,
+            "z": 0.0
+        },
+        "Vertex_0003": {
+            "aabb": [
+                136.973167,
+                126.057913,
+                0.0,
+                139.764508,
+                127.893032,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    139.764508,
+                    126.057913,
+                    0.0
+                ],
+                [
+                    136.973167,
+                    126.057913,
+                    0.0
+                ],
+                [
+                    136.973167,
+                    127.893032,
+                    0.0
+                ],
+                [
+                    139.764508,
+                    127.893032,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0003",
+            "index": 3,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 2,
+            "vertex_color": "#ff8c00",
+            "vertex_size": 7,
+            "x": 138.368838,
+            "y": 126.975473,
+            "z": 0.0
+        },
+        "Vertex_0004": {
+            "aabb": [
+                126.305983,
+                124.655455,
+                0.0,
+                129.24607,
+                126.448075,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    129.24607,
+                    124.655455,
+                    0.0
+                ],
+                [
+                    126.305983,
+                    124.655455,
+                    0.0
+                ],
+                [
+                    126.305983,
+                    126.448075,
+                    0.0
+                ],
+                [
+                    129.24607,
+                    126.448075,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0004",
+            "index": 4,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 2,
+            "vertex_color": "#ff8c00",
+            "vertex_size": 7,
+            "x": 127.776027,
+            "y": 125.551765,
+            "z": 0.0
+        },
+        "Vertex_0005": {
+            "aabb": [
+                138.248129,
+                124.081722,
+                0.0,
+                141.124468,
+                125.895592,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    141.124468,
+                    125.895592,
+                    0.0
+                ],
+                [
+                    141.124468,
+                    124.081722,
+                    0.0
+                ],
+                [
+                    138.248129,
+                    124.081722,
+                    0.0
+                ],
+                [
+                    138.248129,
+                    125.895592,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0005",
+            "index": 5,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 2,
+            "vertex_color": "#ff8c00",
+            "vertex_size": 7,
+            "x": 139.686299,
+            "y": 124.988657,
+            "z": 0.0
+        },
+        "Vertex_0006": {
+            "aabb": [
+                128.133423,
+                126.646101,
+                0.0,
+                131.654024,
+                130.725993,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    128.133423,
+                    127.793567,
+                    0.0
+                ],
+                [
+                    128.133423,
+                    130.194759,
+                    0.0
+                ],
+                [
+                    128.169134,
+                    130.194759,
+                    0.0
+                ],
+                [
+                    128.169134,
+                    130.725993,
+                    0.0
+                ],
+                [
+                    131.4203,
+                    130.725993,
+                    0.0
+                ],
+                [
+                    131.4203,
+                    128.303565,
+                    0.0
+                ],
+                [
+                    131.654024,
+                    128.303565,
+                    0.0
+                ],
+                [
+                    131.654024,
+                    126.646101,
+                    0.0
+                ],
+                [
+                    128.169134,
+                    126.646101,
+                    0.0
+                ],
+                [
+                    128.169134,
+                    127.793567,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0006",
+            "index": 6,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 3,
+            "vertex_color": "#4682b4",
+            "vertex_size": 7,
+            "x": 129.509203,
+            "y": 128.732797,
+            "z": 0.0
+        },
+        "Vertex_0007": {
+            "aabb": [
+                129.408391,
+                120.065591,
+                0.0,
+                138.085808,
+                128.339269,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    129.408391,
+                    126.646101,
+                    0.0
+                ],
+                [
+                    131.654024,
+                    126.646101,
+                    0.0
+                ],
+                [
+                    131.654024,
+                    128.339269,
+                    0.0
+                ],
+                [
+                    134.813405,
+                    128.339269,
+                    0.0
+                ],
+                [
+                    134.813405,
+                    125.895592,
+                    0.0
+                ],
+                [
+                    138.085808,
+                    125.895592,
+                    0.0
+                ],
+                [
+                    138.085808,
+                    124.081722,
+                    0.0
+                ],
+                [
+                    136.747098,
+                    124.081722,
+                    0.0
+                ],
+                [
+                    136.747098,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    131.618326,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    131.618326,
+                    124.655455,
+                    0.0
+                ],
+                [
+                    129.408391,
+                    124.655455,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0007",
+            "index": 7,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 2,
+            "type": 0,
+            "vertex_color": "#8b8b83",
+            "vertex_size": 7,
+            "x": 133.721175,
+            "y": 124.947288,
+            "z": 0.0
+        },
+        "Vertex_0008": {
+            "aabb": [
+                138.050097,
+                124.117432,
+                0.0,
+                138.28384,
+                124.946158,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    138.28384,
+                    124.117432,
+                    0.0
+                ],
+                [
+                    138.050097,
+                    124.117432,
+                    0.0
+                ],
+                [
+                    138.050097,
+                    124.946158,
+                    0.0
+                ],
+                [
+                    138.28384,
+                    124.946158,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0008",
+            "index": 8,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 138.166969,
+            "y": 124.531795,
+            "z": 0.0
+        },
+        "Vertex_0009": {
+            "aabb": [
+                136.775135,
+                126.922349,
+                0.0,
+                137.008878,
+                127.729825,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    137.008878,
+                    126.922349,
+                    0.0
+                ],
+                [
+                    136.775135,
+                    126.922349,
+                    0.0
+                ],
+                [
+                    136.775135,
+                    127.729825,
+                    0.0
+                ],
+                [
+                    137.008878,
+                    127.729825,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0009",
+            "index": 9,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 136.892006,
+            "y": 127.326087,
+            "z": 0.0
+        },
+        "Vertex_0010": {
+            "aabb": [
+                136.94513,
+                123.883689,
+                0.0,
+                137.986349,
+                124.117432,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    136.94513,
+                    123.883689,
+                    0.0
+                ],
+                [
+                    136.94513,
+                    124.117432,
+                    0.0
+                ],
+                [
+                    137.986349,
+                    124.117432,
+                    0.0
+                ],
+                [
+                    137.986349,
+                    123.883689,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0010",
+            "index": 10,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 137.465739,
+            "y": 124.000561,
+            "z": 0.0
+        },
+        "Vertex_0011": {
+            "aabb": [
+                136.909419,
+                120.065591,
+                0.0,
+                141.124468,
+                123.9194,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    141.124468,
+                    123.9194,
+                    0.0
+                ],
+                [
+                    141.124468,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    136.909419,
+                    120.065591,
+                    0.0
+                ],
+                [
+                    136.909419,
+                    123.9194,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0011",
+            "index": 11,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 1,
+            "vertex_color": "#20b2aa",
+            "vertex_size": 7,
+            "x": 139.016944,
+            "y": 121.992495,
+            "z": 0.0
+        },
+        "Vertex_0012": {
+            "aabb": [
+                128.424132,
+                124.457422,
+                0.0,
+                129.210359,
+                124.691165,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    128.424132,
+                    124.457422,
+                    0.0
+                ],
+                [
+                    128.424132,
+                    124.691165,
+                    0.0
+                ],
+                [
+                    129.210359,
+                    124.691165,
+                    0.0
+                ],
+                [
+                    129.210359,
+                    124.457422,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0012",
+            "index": 12,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 128.817246,
+            "y": 124.574294,
+            "z": 0.0
+        },
+        "Vertex_0013": {
+            "aabb": [
+                135.223931,
+                125.859881,
+                0.0,
+                136.201402,
+                126.093624,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    135.223931,
+                    125.859881,
+                    0.0
+                ],
+                [
+                    135.223931,
+                    126.093624,
+                    0.0
+                ],
+                [
+                    136.201402,
+                    126.093624,
+                    0.0
+                ],
+                [
+                    136.201402,
+                    125.859881,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0013",
+            "index": 13,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 135.712666,
+            "y": 125.976752,
+            "z": 0.0
+        },
+        "Vertex_0014": {
+            "aabb": [
+                130.251578,
+                124.457422,
+                0.0,
+                131.250299,
+                124.691165,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    130.251578,
+                    124.457422,
+                    0.0
+                ],
+                [
+                    130.251578,
+                    124.691165,
+                    0.0
+                ],
+                [
+                    131.250299,
+                    124.691165,
+                    0.0
+                ],
+                [
+                    131.250299,
+                    124.457422,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0014",
+            "index": 14,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 1,
+            "size": 1,
+            "type": 5,
+            "vertex_color": "#ff0000",
+            "vertex_size": 7,
+            "x": 130.750938,
+            "y": 124.574294,
+            "z": 0.0
+        },
+        "Vertex_0015": {
+            "aabb": [
+                132.589009,
+                119.867558,
+                0.0,
+                133.736475,
+                120.101301,
+                0.0
+            ],
+            "category": "node",
+            "geometry": [
+                [
+                    132.589009,
+                    119.867558,
+                    0.0
+                ],
+                [
+                    132.589009,
+                    120.101301,
+                    0.0
+                ],
+                [
+                    133.736475,
+                    120.101301,
+                    0.0
+                ],
+                [
+                    133.736475,
+                    119.867558,
+                    0.0
+                ]
+            ],
+            "id": "Vertex_0015",
+            "index": 15,
+            "ontology_class": "top:Node",
+            "ontology_uri": "http://w3id.org/topologicpy#Node",
+            "perimeter": 2,
+            "size": 2,
+            "type": 6,
+            "vertex_color": "#a52a2a",
+            "vertex_size": 7,
+            "x": 133.162742,
+            "y": 119.98443,
+            "z": 0.0
+        }
+    },
+    "edges": {
+        "Edge_00": {
+            "category": "relationship",
+            "connects": [
+                3,
+                11
+            ],
+            "dst": 9,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0003",
+            "src": 3,
+            "target": "Vertex_0009",
+            "width": 4
+        },
+        "Edge_01": {
+            "category": "relationship",
+            "connects": [
+                7,
+                14
+            ],
+            "dst": 12,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0000",
+            "src": 0,
+            "target": "Vertex_0012",
+            "width": 4
+        },
+        "Edge_02": {
+            "category": "relationship",
+            "connects": [
+                2,
+                14
+            ],
+            "dst": 12,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0004",
+            "src": 4,
+            "target": "Vertex_0012",
+            "width": 4
+        },
+        "Edge_03": {
+            "category": "relationship",
+            "connects": [
+                6,
+                8
+            ],
+            "dst": 2,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0001",
+            "src": 1,
+            "target": "Vertex_0002",
+            "width": 4
+        },
+        "Edge_04": {
+            "category": "relationship",
+            "connects": [
+                0,
+                15
+            ],
+            "dst": 15,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0015",
+            "width": 4
+        },
+        "Edge_05": {
+            "category": "relationship",
+            "connects": [
+                0,
+                13
+            ],
+            "dst": 14,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0014",
+            "width": 4
+        },
+        "Edge_06": {
+            "category": "relationship",
+            "connects": [
+                7,
+                13
+            ],
+            "dst": 14,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0000",
+            "src": 0,
+            "target": "Vertex_0014",
+            "width": 4
+        },
+        "Edge_07": {
+            "category": "relationship",
+            "connects": [
+                5,
+                10
+            ],
+            "dst": 10,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0011",
+            "src": 11,
+            "target": "Vertex_0010",
+            "width": 4
+        },
+        "Edge_08": {
+            "category": "relationship",
+            "connects": [
+                0,
+                10
+            ],
+            "dst": 10,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0010",
+            "width": 4
+        },
+        "Edge_09": {
+            "category": "relationship",
+            "connects": [
+                0,
+                4
+            ],
+            "dst": 6,
+            "edge_color": "blue",
+            "edge_type": 1,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0006",
+            "width": 4
+        },
+        "Edge_10": {
+            "category": "relationship",
+            "connects": [
+                0,
+                12
+            ],
+            "dst": 13,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0013",
+            "width": 4
+        },
+        "Edge_11": {
+            "category": "relationship",
+            "connects": [
+                0,
+                9
+            ],
+            "dst": 8,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0007",
+            "src": 7,
+            "target": "Vertex_0008",
+            "width": 4
+        },
+        "Edge_12": {
+            "category": "relationship",
+            "connects": [
+                6,
+                12
+            ],
+            "dst": 13,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0001",
+            "src": 1,
+            "target": "Vertex_0013",
+            "width": 4
+        },
+        "Edge_13": {
+            "category": "relationship",
+            "connects": [
+                1,
+                9
+            ],
+            "dst": 8,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0005",
+            "src": 5,
+            "target": "Vertex_0008",
+            "width": 4
+        },
+        "Edge_14": {
+            "category": "relationship",
+            "connects": [
+                6,
+                11
+            ],
+            "dst": 9,
+            "edge_color": "red",
+            "edge_type": 0,
+            "ontology_class": "top:Relationship",
+            "ontology_uri": "http://w3id.org/topologicpy#Relationship",
+            "source": "Vertex_0001",
+            "src": 1,
+            "target": "Vertex_0009",
+            "width": 4
+        }
+    }
+}
